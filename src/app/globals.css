@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-50: #fffdf0;
+  --color-gold-100: #fef8be;
+  --color-gold-200: #fdf08f;
+  --color-gold-300: #fbe254;
+  --color-gold-400: #f9d126;
+  --color-gold-500: #d4af37; /* Primary Gold */
+  --color-gold-600: #c5a028;
+  --color-gold-700: #a6811e;
+  --color-gold-800: #89661c;
+  --color-gold-900: #74561b;
+  --color-gold-950: #44300a;
+
+  --color-dark-bg: #0A0A0B;
+  --color-dark-card: #121214;
+  --color-dark-border: #1F1F23;
+  
+  --font-sans: "Montserrat", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --background: #0A0A0B;
+  --foreground: #F8F8F8;
+  --card: #121214;
+  --card-foreground: #F8F8F8;
+  --popover: #0A0A0B;
+  --popover-foreground: #F8F8F8;
+  --primary: #D4AF37;
+  --primary-foreground: #0A0A0B;
+  --secondary: #1F1F23;
+  --secondary-foreground: #F8F8F8;
+  --muted: #1F1F23;
+  --muted-foreground: #A1A1AA;
+  --accent: #D4AF37;
+  --accent-foreground: #0A0A0B;
+  --destructive: #EF4444;
+  --destructive-foreground: #F8F8F8;
+  --border: #1F1F23;
+  --input: #1F1F23;
+  --ring: #D4AF37;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  }
+  
+  .gold-gradient {
+    @apply bg-gradient-to-r from-gold-600 via-gold-400 to-gold-700;
+  }
+
+  .gold-text-gradient {
+    @apply bg-gradient-to-r from-gold-400 via-gold-200 to-gold-600 bg-clip-text text-transparent;
+  }
+
+  .premium-shadow {
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.1);
+  }
+}
